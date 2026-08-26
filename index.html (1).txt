@@ -1,0 +1,1824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Malik Web Studio | Premium Websites for Local Businesses</title>
+
+<meta name="description" content="Professional websites for local businesses. Modern, mobile-friendly and built to turn visitors into customers.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Inter,Arial,Helvetica,sans-serif;
+    background:#06070a;
+    color:#f7f7f8;
+    line-height:1.6;
+    overflow-x:hidden;
+}
+
+body:before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,rgba(92,255,218,.10),transparent 65%);
+    top:-250px;
+    right:-200px;
+    pointer-events:none;
+    z-index:-1;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+/* NAVIGATION */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    background:rgba(6,7,10,.72);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.07);
+}
+
+.nav{
+    height:76px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:900;
+    letter-spacing:-1px;
+}
+
+.logo span{
+    color:#5cffda;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav-links a{
+    color:#a9adb8;
+    font-size:14px;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.nav-cta{
+    padding:11px 18px;
+    border-radius:9px;
+    background:#fff;
+    color:#07080b!important;
+    font-weight:800;
+}
+
+.menu{
+    display:none;
+    font-size:25px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:150px 0 90px;
+    position:relative;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:70px;
+    align-items:center;
+}
+
+.eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:8px 13px;
+    border:1px solid rgba(92,255,218,.22);
+    background:rgba(92,255,218,.06);
+    color:#5cffda;
+    border-radius:100px;
+    font-size:12px;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+.status-dot{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#5cffda;
+    box-shadow:0 0 12px #5cffda;
+}
+
+.hero h1{
+    font-size:clamp(48px,6.4vw,82px);
+    line-height:.98;
+    letter-spacing:-5px;
+    max-width:780px;
+}
+
+.gradient{
+    background:linear-gradient(90deg,#fff,#5cffda);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero-description{
+    color:#9da2ae;
+    font-size:18px;
+    max-width:650px;
+    margin:27px 0 34px;
+}
+
+.buttons{
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:14px 21px;
+    border-radius:9px;
+    font-weight:800;
+    font-size:14px;
+    transition:.25s;
+}
+
+.btn-primary{
+    background:#5cffda;
+    color:#06100d;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(92,255,218,.15);
+}
+
+.btn-secondary{
+    border:1px solid #292d36;
+    background:#0c0e13;
+}
+
+.btn-secondary:hover{
+    border-color:#5cffda;
+}
+
+/* HERO VISUAL */
+
+.dashboard{
+    background:#0d1016;
+    border:1px solid #252a33;
+    border-radius:20px;
+    padding:12px;
+    box-shadow:0 35px 100px rgba(0,0,0,.55);
+    transform:perspective(1000px) rotateY(-4deg) rotateX(2deg);
+}
+
+.browser-bar{
+    height:34px;
+    display:flex;
+    align-items:center;
+    gap:7px;
+    padding:0 10px;
+}
+
+.browser-dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#343944;
+}
+
+.browser-address{
+    flex:1;
+    height:22px;
+    background:#171a21;
+    border-radius:5px;
+    margin-left:8px;
+}
+
+.dashboard-site{
+    background:#f4f6f7;
+    color:#111;
+    border-radius:11px;
+    overflow:hidden;
+    min-height:440px;
+}
+
+.demo-nav{
+    height:55px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+    font-weight:900;
+    font-size:13px;
+}
+
+.demo-links{
+    display:flex;
+    gap:16px;
+    color:#777;
+    font-size:9px;
+}
+
+.demo-main{
+    padding:45px 30px;
+}
+
+.demo-small{
+    font-size:9px;
+    color:#777;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.demo-main h2{
+    font-size:38px;
+    line-height:1;
+    margin:12px 0;
+    max-width:350px;
+}
+
+.demo-main p{
+    color:#777;
+    font-size:11px;
+    max-width:320px;
+    margin-bottom:22px;
+}
+
+.demo-btn{
+    display:inline-block;
+    background:#111;
+    color:white;
+    padding:10px 15px;
+    border-radius:5px;
+    font-size:9px;
+}
+
+.demo-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:9px;
+    padding:0 30px 30px;
+}
+
+.demo-card{
+    height:75px;
+    background:#e2e5e8;
+    border-radius:7px;
+}
+
+/* TRUST */
+
+.trust{
+    padding:25px 0;
+    border-top:1px solid #181b22;
+    border-bottom:1px solid #181b22;
+    background:#090b0f;
+}
+
+.trust-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.trust-text{
+    color:#666c78;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.trust-items{
+    display:flex;
+    gap:35px;
+    color:#747a85;
+    font-size:13px;
+    font-weight:800;
+}
+
+/* SECTIONS */
+
+section{
+    padding:120px 0;
+}
+
+.section-head{
+    max-width:700px;
+    margin-bottom:55px;
+}
+
+.kicker{
+    color:#5cffda;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:11px;
+    font-weight:900;
+}
+
+.section-head h2{
+    font-size:clamp(36px,5vw,58px);
+    line-height:1.02;
+    letter-spacing:-3px;
+    margin:12px 0 17px;
+}
+
+.section-head p{
+    color:#888e99;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:17px;
+}
+
+.service{
+    padding:30px;
+    background:#0c0f14;
+    border:1px solid #20242c;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-7px);
+    border-color:#5cffda;
+}
+
+.service-icon{
+    width:43px;
+    height:43px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    background:#13171d;
+    border:1px solid #292e37;
+    color:#5cffda;
+    font-weight:900;
+    margin-bottom:25px;
+}
+
+.service h3{
+    font-size:19px;
+    margin-bottom:10px;
+}
+
+.service p{
+    color:#858b97;
+    font-size:13px;
+}
+
+/* PORTFOLIO */
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.project{
+    border:1px solid #22262e;
+    background:#0c0f14;
+    border-radius:17px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-7px);
+    border-color:#373d48;
+}
+
+.project-preview{
+    height:310px;
+    padding:20px;
+    background:linear-gradient(135deg,#222a35,#101319);
+}
+
+.project:nth-child(2) .project-preview{
+    background:linear-gradient(135deg,#30251f,#111316);
+}
+
+.project:nth-child(3) .project-preview{
+    background:linear-gradient(135deg,#1c302c,#101615);
+}
+
+.project:nth-child(4) .project-preview{
+    background:linear-gradient(135deg,#292332,#111117);
+}
+
+.fake-browser{
+    height:100%;
+    background:#f5f5f5;
+    color:#111;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.fake-top{
+    height:27px;
+    background:#e8e8e8;
+    display:flex;
+    align-items:center;
+    padding-left:10px;
+    gap:4px;
+}
+
+.fake-top span{
+    width:5px;
+    height:5px;
+    background:#aaa;
+    border-radius:50%;
+}
+
+.fake-content{
+    padding:25px;
+}
+
+.fake-content small{
+    font-size:8px;
+    color:#777;
+}
+
+.fake-content h3{
+    font-size:30px;
+    line-height:1;
+    margin-top:18px;
+}
+
+.fake-line{
+    height:7px;
+    width:70%;
+    background:#ddd;
+    border-radius:4px;
+    margin-top:16px;
+}
+
+.fake-boxes{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:7px;
+    margin-top:25px;
+}
+
+.fake-box{
+    height:70px;
+    background:#ddd;
+    border-radius:5px;
+}
+
+.project-info{
+    padding:24px;
+}
+
+.project-top{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+.project-info h3{
+    font-size:19px;
+}
+
+.project-tag{
+    font-size:9px;
+    padding:5px 8px;
+    border-radius:20px;
+    border:1px solid #303641;
+    color:#8d94a0;
+    height:max-content;
+}
+
+.project-info p{
+    color:#858b96;
+    font-size:13px;
+    margin-top:7px;
+}
+
+/* PRICING */
+
+.pricing-section{
+    background:#090b0f;
+    border-top:1px solid #171a20;
+    border-bottom:1px solid #171a20;
+}
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    align-items:stretch;
+}
+
+.price-card{
+    background:#0d1016;
+    border:1px solid #252a33;
+    border-radius:18px;
+    padding:35px;
+}
+
+.price-card.featured{
+    border-color:#5cffda;
+    box-shadow:0 20px 70px rgba(92,255,218,.06);
+}
+
+.price-label{
+    color:#5cffda;
+    text-transform:uppercase;
+    font-size:10px;
+    letter-spacing:2px;
+    font-weight:900;
+}
+
+.price-card h3{
+    font-size:25px;
+    margin-top:10px;
+}
+
+.price{
+    font-size:55px;
+    font-weight:900;
+    letter-spacing:-3px;
+    margin:15px 0 4px;
+}
+
+.price span{
+    color:#7d838f;
+    font-size:13px;
+    letter-spacing:0;
+    font-weight:normal;
+}
+
+.price-desc{
+    color:#838995;
+    font-size:13px;
+}
+
+.features{
+    list-style:none;
+    margin:25px 0;
+}
+
+.features li{
+    padding:9px 0;
+    border-bottom:1px solid #20242c;
+    color:#b4bac4;
+    font-size:13px;
+}
+
+.features li:before{
+    content:"✓";
+    color:#5cffda;
+    font-weight:900;
+    margin-right:10px;
+}
+
+/* PROCESS */
+
+.process{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.step{
+    border-top:1px solid #2a2f38;
+    padding-top:22px;
+}
+
+.step-number{
+    color:#5cffda;
+    font-size:12px;
+    font-weight:900;
+    margin-bottom:25px;
+}
+
+.step h3{
+    font-size:18px;
+    margin-bottom:9px;
+}
+
+.step p{
+    color:#7f8590;
+    font-size:13px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:17px;
+}
+
+.testimonial{
+    background:#0c0f14;
+    border:1px solid #20242c;
+    padding:27px;
+    border-radius:15px;
+}
+
+.stars{
+    color:#5cffda;
+    letter-spacing:2px;
+    margin-bottom:18px;
+}
+
+.testimonial p{
+    color:#b0b5be;
+    font-size:14px;
+}
+
+.person{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:22px;
+}
+
+.avatar{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#1a2028;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:900;
+    color:#5cffda;
+}
+
+.person strong{
+    display:block;
+    font-size:13px;
+}
+
+.person small{
+    color:#6e7480;
+}
+
+/* FAQ */
+
+.faq{
+    max-width:850px;
+}
+
+details{
+    border-bottom:1px solid #242830;
+    padding:21px 0;
+}
+
+summary{
+    cursor:pointer;
+    font-weight:800;
+    list-style:none;
+}
+
+summary::-webkit-details-marker{
+    display:none;
+}
+
+details p{
+    color:#818793;
+    font-size:14px;
+    margin-top:13px;
+}
+
+/* CTA */
+
+.cta{
+    padding:130px 0;
+    text-align:center;
+    background:
+        radial-gradient(circle at center,rgba(92,255,218,.08),transparent 45%);
+}
+
+.cta h2{
+    font-size:clamp(40px,6vw,70px);
+    line-height:1;
+    letter-spacing:-4px;
+    max-width:850px;
+    margin:auto;
+}
+
+.cta p{
+    max-width:600px;
+    margin:20px auto 30px;
+    color:#858b96;
+}
+
+.contact-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+/* FOOTER */
+
+footer{
+    padding:40px 0;
+    border-top:1px solid #191c23;
+    background:#050608;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.footer-brand{
+    font-weight:900;
+}
+
+.footer-brand span{
+    color:#5cffda;
+}
+
+.footer p{
+    color:#666c77;
+    font-size:12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .dashboard{
+        transform:none;
+    }
+
+    .services{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .process{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .testimonials{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .hero h1{
+        letter-spacing:-3px;
+    }
+
+    .services,
+    .portfolio-grid,
+    .pricing-grid,
+    .testimonials{
+        grid-template-columns:1fr;
+    }
+
+    .process{
+        grid-template-columns:1fr;
+    }
+
+    .trust-items{
+        gap:15px;
+        flex-wrap:wrap;
+    }
+
+    .demo-links{
+        display:none;
+    }
+
+    section{
+        padding:85px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="container nav">
+
+<a href="#" class="logo">
+Malik<span>Web.</span>
+</a>
+
+<div class="nav-links">
+<a href="#services">Services</a>
+<a href="#work">Our Work</a>
+<a href="#pricing">Pricing</a>
+<a href="#process">Process</a>
+<a href="#contact" class="nav-cta">Get Started</a>
+</div>
+
+<div class="menu">☰</div>
+
+</div>
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<div class="eyebrow">
+<span class="status-dot"></span>
+Taking on new businesses
+</div>
+
+<h1>
+Websites that make your business look
+<span class="gradient">exceptional.</span>
+</h1>
+
+<p class="hero-description">
+We design modern, high-performance websites for local businesses
+that want to look professional, build trust and turn more visitors
+into customers.
+</p>
+
+<div class="buttons">
+
+<a href="#work" class="btn btn-primary">
+View Our Work →
+</a>
+
+<a href="#contact" class="btn btn-secondary">
+Get A Website
+</a>
+
+</div>
+
+</div>
+
+
+<!-- WEBSITE MOCKUP -->
+
+<div class="dashboard">
+
+<div class="browser-bar">
+<span class="browser-dot"></span>
+<span class="browser-dot"></span>
+<span class="browser-dot"></span>
+<div class="browser-address"></div>
+</div>
+
+<div class="dashboard-site">
+
+<div class="demo-nav">
+
+<strong>YOUR BUSINESS</strong>
+
+<div class="demo-links">
+<span>HOME</span>
+<span>SERVICES</span>
+<span>ABOUT</span>
+<span>CONTACT</span>
+</div>
+
+</div>
+
+<div class="demo-main">
+
+<div class="demo-small">
+Premium Local Business
+</div>
+
+<h2>
+Your business deserves a better website.
+</h2>
+
+<p>
+A professional online presence designed to
+make your business stand out.
+</p>
+
+<span class="demo-btn">
+BOOK NOW →
+</span>
+
+</div>
+
+<div class="demo-cards">
+<div class="demo-card"></div>
+<div class="demo-card"></div>
+<div class="demo-card"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- TRUST -->
+
+<div class="trust">
+
+<div class="container trust-inner">
+
+<div class="trust-text">
+Built for modern local businesses
+</div>
+
+<div class="trust-items">
+<span>BARBERS</span>
+<span>BEAUTY</span>
+<span>TRADES</span>
+<span>AUTOMOTIVE</span>
+<span>HOSPITALITY</span>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">What we do</div>
+
+<h2>
+Everything you need to look professional online.
+</h2>
+
+<p>
+We don't just make pages. We create complete online
+experiences designed around your customers.
+</p>
+
+</div>
+
+
+<div class="services">
+
+<div class="service">
+
+<div class="service-icon">01</div>
+
+<h3>Custom Website Design</h3>
+
+<p>
+A unique website designed specifically around your
+business, brand and customers.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-icon">02</div>
+
+<h3>Mobile Optimisation</h3>
+
+<p>
+Your website will look great on phones, tablets,
+laptops and desktop computers.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-icon">03</div>
+
+<h3>Online Booking</h3>
+
+<p>
+Make it simple for customers to book appointments,
+request quotes or contact you.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-icon">04</div>
+
+<h3>Google Integration</h3>
+
+<p>
+Maps, reviews, contact information and other
+important customer tools.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-icon">05</div>
+
+<h3>Fast Performance</h3>
+
+<p>
+Lightweight websites designed to load quickly
+and provide a smooth customer experience.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-icon">06</div>
+
+<h3>Ongoing Support</h3>
+
+<p>
+Need an update? We can keep your website
+fresh and up to date.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section id="work">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">Portfolio</div>
+
+<h2>
+A website for almost every type of business.
+</h2>
+
+<p>
+Here are examples of the websites we can create.
+These are demonstration concepts designed to show
+what your business could look like online.
+</p>
+
+</div>
+
+
+<div class="portfolio-grid">
+
+
+<!-- BARBER -->
+
+<div class="project">
+
+<div class="project-preview">
+
+<div class="fake-browser">
+
+<div class="fake-top">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="fake-content">
+
+<small>SCOTT'S BARBERS</small>
+
+<h3>
+Premium cuts.<br>
+Sharp results.
+</h3>
+
+<div class="fake-line"></div>
+
+<div class="fake-boxes">
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-info">
+
+<div class="project-top">
+<h3>Scott's Barbers</h3>
+<span class="project-tag">BARBER</span>
+</div>
+
+<p>
+Premium barber website with services, gallery,
+booking and location sections.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- BEAUTY -->
+
+<div class="project">
+
+<div class="project-preview">
+
+<div class="fake-browser">
+
+<div class="fake-top">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="fake-content">
+
+<small>RUMAISA BEAUTY</small>
+
+<h3>
+Beauty made<br>
+simple.
+</h3>
+
+<div class="fake-line"></div>
+
+<div class="fake-boxes">
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-info">
+
+<div class="project-top">
+<h3>Rumaisa Beauty</h3>
+<span class="project-tag">BEAUTY</span>
+</div>
+
+<p>
+Elegant beauty website with treatments,
+pricing, booking and customer information.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- GARAGE -->
+
+<div class="project">
+
+<div class="project-preview">
+
+<div class="fake-browser">
+
+<div class="fake-top">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="fake-content">
+
+<small>PRO AUTO SERVICES</small>
+
+<h3>
+Keep your car<br>
+running right.
+</h3>
+
+<div class="fake-line"></div>
+
+<div class="fake-boxes">
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-info">
+
+<div class="project-top">
+<h3>Pro Auto Services</h3>
+<span class="project-tag">AUTOMOTIVE</span>
+</div>
+
+<p>
+High-converting garage website with services,
+reviews, contact details and quote requests.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- TRADES -->
+
+<div class="project">
+
+<div class="project-preview">
+
+<div class="fake-browser">
+
+<div class="fake-top">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<div class="fake-content">
+
+<small>NORTHWEST PLUMBING</small>
+
+<h3>
+Reliable service.<br>
+Every time.
+</h3>
+
+<div class="fake-line"></div>
+
+<div class="fake-boxes">
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+<div class="fake-box"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-info">
+
+<div class="project-top">
+<h3>NorthWest Plumbing</h3>
+<span class="project-tag">TRADES</span>
+</div>
+
+<p>
+Lead-generation website designed to encourage
+customers to call and request a quote.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing" class="pricing-section">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">Pricing</div>
+
+<h2>
+Professional website. Simple monthly price.
+</h2>
+
+<p>
+No massive agency bill. Get a professional online
+presence without a huge upfront cost.
+</p>
+
+</div>
+
+
+<div class="pricing-grid">
+
+
+<div class="price-card">
+
+<div class="price-label">
+Essential
+</div>
+
+<h3>Starter Website</h3>
+
+<div class="price">
+£50 <span>/ month</span>
+</div>
+
+<div class="price-desc">
+Perfect for small local businesses.
+</div>
+
+<ul class="features">
+<li>Professional website</li>
+<li>Mobile responsive design</li>
+<li>Hosting</li>
+<li>SSL security</li>
+<li>Domain connection</li>
+<li>Contact buttons</li>
+<li>Basic ongoing support</li>
+</ul>
+
+<a href="#contact" class="btn btn-secondary">
+Ask About Your Website
+</a>
+
+</div>
+
+
+<div class="price-card featured">
+
+<div class="price-label">
+Popular
+</div>
+
+<h3>Business Website</h3>
+
+<div class="price">
+Custom <span>quote</span>
+</div>
+
+<div class="price-desc">
+For businesses wanting more advanced functionality.
+</div>
+
+<ul class="features">
+<li>Everything in Starter</li>
+<li>Online booking integration</li>
+<li>Advanced animations</li>
+<li>Multiple service pages</li>
+<li>Gallery / portfolio</li>
+<li>Google Maps integration</li>
+<li>Advanced custom features</li>
+</ul>
+
+<a href="#contact" class="btn btn-primary">
+Discuss Your Project
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROCESS -->
+
+<section id="process">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">Our process</div>
+
+<h2>
+From idea to live website.
+</h2>
+
+<p>
+We keep the process simple and straightforward.
+</p>
+
+</div>
+
+
+<div class="process">
+
+<div class="step">
+
+<div class="step-number">01 / DISCOVER</div>
+
+<h3>Tell us about your business</h3>
+
+<p>
+We learn about your business, services,
+customers and goals.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<div class="step-number">02 / DESIGN</div>
+
+<h3>We create the design</h3>
+
+<p>
+We create a website concept that fits
+your business and brand.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<div class="step-number">03 / BUILD</div>
+
+<h3>We build your website</h3>
+
+<p>
+Your website is developed, tested and
+optimised across different devices.
+</p>
+
+</div>
+
+
+<div class="step">
+
+<div class="step-number">04 / LAUNCH</div>
+
+<h3>Go live</h3>
+
+<p>
+Your website gets connected to your domain
+and launched online.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">Client experience</div>
+
+<h2>
+Professional from start to finish.
+</h2>
+
+<p>
+Example testimonials for demonstration purposes.
+</p>
+
+</div>
+
+
+<div class="testimonials">
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“Absolutely love the new website. It looks
+so much more professional and makes it much
+easier for customers to find us.”
+</p>
+
+<div class="person">
+
+<div class="avatar">
+S
+</div>
+
+<div>
+<strong>Scott</strong>
+<small>Barber business</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“The whole process was straightforward and
+the website looks brilliant on my phone.
+Exactly what I wanted.”
+</p>
+
+<div class="person">
+
+<div class="avatar">
+R
+</div>
+
+<div>
+<strong>Rumaisa</strong>
+<small>Beauty business</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“Professional design, quick communication and
+a website that actually makes the business
+look established.”
+</p>
+
+<div class="person">
+
+<div class="avatar">
+A
+</div>
+
+<div>
+<strong>Adam</strong>
+<small>Local business owner</small>
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="kicker">FAQ</div>
+
+<h2>
+Questions businesses usually ask.
+</h2>
+
+</div>
+
+
+<div class="faq">
+
+<details open>
+<summary>How much does a website cost?</summary>
+
+<p>
+Our starter website package is £50 per month.
+More advanced websites are individually quoted
+depending on the functionality required.
+</p>
+
+</details>
+
+
+<details>
+<summary>Do I need to buy hosting?</summary>
+
+<p>
+No. Hosting can be included as part of your
+website package.
+</p>
+
+</details>
+
+
+<details>
+<summary>Can you add online bookings?</summary>
+
+<p>
+Yes. Booking systems can be integrated into
+websites depending on the business and the
+booking platform being used.
+</p>
+
+</details>
+
+
+<details>
+<summary>Will my website work on mobile?</summary>
+
+<p>
+Yes. Every website we create is designed to
+work across phones, tablets and computers.
+</p>
+
+</details>
+
+
+<details>
+<summary>Can I change my website later?</summary>
+
+<p>
+Yes. We can make content updates and changes
+to your website as your business develops.
+</p>
+
+</details>
+
+
+<details>
+<summary>How do I get started?</summary>
+
+<p>
+Simply contact us using the phone number or
+email address below and tell us about your business.
+</p>
+
+</details>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+
+<section id="contact" class="cta">
+
+<div class="container">
+
+<div class="kicker">
+Let's build something better
+</div>
+
+<h2>
+Ready to give your business a website it deserves?
+</h2>
+
+<p>
+Tell us what you do and we'll discuss what we
+can build for your business.
+</p>
+
+<div class="contact-buttons">
+
+<a href="tel:07355058726" class="btn btn-primary">
+📞 Call 07355 058726
+</a>
+
+<a href="mailto:malik.ahm78600@gmail.com" class="btn btn-secondary">
+✉ Email Us
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer">
+
+<div class="footer-brand">
+Malik<span>Web.</span>
+</div>
+
+<p>
+© 2026 Malik Web Studio. All rights reserved.
+</p>
+
+<div>
+<p>
+07355 058726 · malik.ahm78600@gmail.com
+</p>
+</div>
+
+</div>
+
+</footer>
+
+
+</body>
+</html>
